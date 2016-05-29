@@ -3,6 +3,7 @@
 Lucene search
 
 * Store index into disk. Currently only memory.
+* There are issues with the Lucene analyzers
 
 
 Spatial
