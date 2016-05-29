@@ -2,7 +2,7 @@
 
 Lucene search
 
-* 
+* Store index into disk. Currently only memory.
 
 
 Spatial
