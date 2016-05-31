@@ -35,7 +35,7 @@ Now, to link the two above RDD's do:
 
 
 ```
-val linked = luceneRDD.link(leftCountriesRDD, linker, 10)
+val linked = luceneRDD.link(leftCountriesRDD, prefixLinker, 10)
 ```
 
 where `linked` has type `RDD[(String, List[SparkScoreDoc])]`
