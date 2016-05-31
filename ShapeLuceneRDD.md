@@ -32,3 +32,11 @@ For more human friendly format, try
 shapes.knnSearch( (7.433534, 46.948380), 20).flatMap(_.doc.textField("_1")).foreach(println)
 ```
 
+## Circle search
+
+Now, let's see how many entries our dataset has within 1km around Bern.
+
+```
+shapes.circleSearch( (7.433534, 46.948380), 1, 1000).size
+shapes.circleSearch( (7.433534, 46.948380), 1, 10).foreach(println)
+``` 
