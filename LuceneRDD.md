@@ -8,7 +8,6 @@ Then, define a set of prefixes for countries.
 import org.apache.spark.rdd.RDD
 val leftCountries = Array("gree", "germa", "spa", "ita")
 val leftCountriesRDD: RDD[String] = sc.parallelize(leftCountries)
-
 ```
 
 Load the list of all county names and instantiate a `LuceneRDD`
@@ -26,7 +25,7 @@ val luceneRDD = LuceneRDD(countries)
 Finally, there is one more input before performing the record linkage, i.e., specify how to link the leftCountries with countries. To do so, you require to define a function
 
 ```
-def linker(country: String): String = {
+def prefixLinker(country: String): String = {
       s"_1:${country}*"
     }
 ```
@@ -36,4 +35,7 @@ Now, to link the two above RDD's do:
 
 
 ```
+val linked = luceneRDD.link(leftCountriesRDD, linker, 10)
 ```
+
+where `linked` has type `RDD[(String, List[SparkScoreDoc])]`
