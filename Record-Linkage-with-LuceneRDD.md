@@ -6,8 +6,8 @@ First, define a set of prefixes for countries.
 
 ```
 import org.apache.spark.rdd.RDD
-val leftCountries = Array("gree", "germa", "spa", "ita")
-val leftCountriesRDD: RDD[String] = sc.parallelize(leftCountries)
+val approxCountries = Array("gree", "germa", "spa", "ita")
+val approxCountriesRDD: RDD[String] = sc.parallelize(approxCountries)
 ```
 
 Second, load the list of all county names and instantiate a `LuceneRDD`. This instantiates a lucene index per Spark executor.
@@ -21,8 +21,7 @@ val countries = sc.parallelize(Source.fromFile("src/test/resources/countries.txt
 val luceneRDD = LuceneRDD(countries)
 ```
 
-
-Finally, there is one more input before performing the record linkage, i.e., specify how to link the leftCountries with countries. To do so, you require to define a function
+Finally, there is one more input required for the entity linkage, i.e., specify how to link the approxCountries with all countries. To do so, you require to define a function
 
 ```
 def prefixLinker(country: String): String = {
@@ -33,9 +32,8 @@ def prefixLinker(country: String): String = {
 Now, to link the two above RDD's do:
 
 
-
 ```
-val linked = luceneRDD.link(leftCountriesRDD, prefixLinker, 10)
+val linked = luceneRDD.link(approxCountries, prefixLinker, 10)
 ```
 
 where `linked` has type `RDD[(String, List[SparkScoreDoc])]`
