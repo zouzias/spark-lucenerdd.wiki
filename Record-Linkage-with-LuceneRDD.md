@@ -1,8 +1,8 @@
-Examples using LuceneRDD
+Here we give an example of entity linkage between two datasets. One dataset is the prefix of country names, whereas the second dataset is all the countries. See `approxCountries` and `countries`, respectively below.
 
-Start spark-shell with spark-lucenerdd's assembly JAR loaded. 
+We assume that you started `spark-shell` with spark-lucenerdd's assembly JAR loaded. 
 
-Then, define a set of prefixes for countries.
+First, define a set of prefixes for countries.
 
 ```
 import org.apache.spark.rdd.RDD
@@ -10,7 +10,7 @@ val leftCountries = Array("gree", "germa", "spa", "ita")
 val leftCountriesRDD: RDD[String] = sc.parallelize(leftCountries)
 ```
 
-Load the list of all county names and instantiate a `LuceneRDD`
+Second, load the list of all county names and instantiate a `LuceneRDD`. This instantiates a lucene index per Spark executor.
 
 ```
 import scala.io.Source
