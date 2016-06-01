@@ -37,3 +37,5 @@ val linked = luceneRDD.link(approxCountries, prefixLinker, 10)
 ```
 
 where `linked` has type `RDD[(String, List[SparkScoreDoc])]`
+
+See also [[scripts/examples/linkageFuzzyExample.scala]] or [[scripts/examples/linkagePrefixExample.scala]]
