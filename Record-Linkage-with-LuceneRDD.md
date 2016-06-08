@@ -1,4 +1,4 @@
-Here we give an example of entity linkage between two datasets. One dataset is the prefix of country names, whereas the second dataset is all the countries. See `approxCountries` and `countries`, respectively below.
+Here we give an example of entity linkage between two datasets. One dataset is the prefix of country names, whereas the second dataset is all countries. See `approxCountries` and `countries`, respectively below.
 
 We assume that you started `spark-shell` with spark-lucenerdd's assembly JAR loaded. 
 
@@ -10,7 +10,7 @@ val approxCountries = Array("gree", "germa", "spa", "ita")
 val approxCountriesRDD: RDD[String] = sc.parallelize(approxCountries)
 ```
 
-Second, load the list of all county names and instantiate a `LuceneRDD`. This instantiates a lucene index per Spark executor.
+Second, load the list of all country names and instantiate a `LuceneRDD` object, which instantiates a Lucene index per Spark executor.
 
 ```
 import scala.io.Source
@@ -24,7 +24,7 @@ val luceneRDD = LuceneRDD(countries)
 Finally, there is one more input required for the entity linkage, i.e., specify how to link the approxCountries with all countries. To do so, you require to define a function
 
 ```
-def prefixLinker(country: String): String = {
+val prefixLinker = (country: String) => {
       s"_1:${country}*"
     }
 ```
