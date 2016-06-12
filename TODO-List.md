@@ -4,9 +4,9 @@ Lucene search
 
 * Store index into disk. Currently only memory.
 * Add implicit convesions from a DataFrame!
+* Record linkage: add unit tests with examples from academia.
 
 Spatial
-
 * Add more implicit convertions
 * Bounding box filter
 * Facet by distance
