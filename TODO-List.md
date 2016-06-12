@@ -3,8 +3,7 @@
 Lucene search
 
 * Store index into disk. Currently only memory.
-* There are issues with the Lucene analyzers
-
+* Add implicit convesions from a DataFrame!
 
 Spatial
 
