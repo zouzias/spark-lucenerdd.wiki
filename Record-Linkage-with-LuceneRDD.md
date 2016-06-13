@@ -1,5 +1,11 @@
 Here we give an example of record linkage between two datasets. One dataset is the prefix of country names, whereas the second dataset is all countries. See `approxCountries` and `countries`, respectively below.
 
+## TL; DR
+
+See also [prefix linkage](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/examples/linkagePrefixExample.scala) or [fuzzy linkage](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/examples/linkageFuzzyExample.scala)
+
+### Example
+
 We assume that you started `spark-shell` with spark-lucenerdd's assembly JAR loaded. 
 
 First, define a set of prefixes for countries.
@@ -37,5 +43,3 @@ val linked = luceneRDD.link(approxCountries, prefixLinker, 10)
 ```
 
 where `linked` has type `RDD[(String, List[SparkScoreDoc])]`
-
-See also [prefix linkage](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/examples/linkagePrefixExample.scala) or [fuzzy linkage](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/examples/linkageFuzzyExample.scala)
