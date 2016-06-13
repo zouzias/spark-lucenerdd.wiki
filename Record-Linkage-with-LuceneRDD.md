@@ -4,6 +4,11 @@ Here we give an example of record linkage between two datasets. One dataset is t
 
 See also [prefix linkage](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/examples/linkagePrefixExample.scala) or [fuzzy linkage](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/examples/linkageFuzzyExample.scala)
 
+Examples with "real-world" datasets are available below:
+
+* [DBLP vs ACM](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/recordLinkage/runACMBenchmark.scala)
+* [DBLP vs Scholar](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/recordLinkage/runScholarBenchmark.scala)
+* [Amazon vs Google](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/recordLinkage/runProductBenchmark.scala)
 ### Example
 
 We assume that you started `spark-shell` with spark-lucenerdd's assembly JAR loaded. 
