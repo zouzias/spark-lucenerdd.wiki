@@ -1,5 +1,9 @@
 
 
+
+* Add example for faceted search
+
+
 Lucene search
 
 * Store index into disk. Currently only memory.
