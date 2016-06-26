@@ -11,6 +11,8 @@ Examples with "real-world" datasets are available below:
 * [Amazon vs Google](https://github.com/zouzias/spark-Lucenerdd/blob/master/scripts/recordLinkage/runProductBenchmark.scala)
 * [Abt vs Buy](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/recordLinkage/runAbtBenchmark.scala)
 
+To run all the above examples, you should provide the spark-csv jars. See `./spark-shell-csv.sh` script
+
 ### Example
 
 We assume that you started `spark-shell` with spark-lucenerdd's assembly JAR loaded. 
