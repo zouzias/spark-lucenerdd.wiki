@@ -6,6 +6,7 @@ Lucene search
 * Add implicit convesions from a DataFrame!
 * Record linkage: add unit tests with examples from academia.
 * Return count queries?
+* Cleanup implicits mess using spray-json's approach for Collections.
 
 Spatial
 * Add more implicit convertions
@@ -13,6 +14,6 @@ Spatial
 * Facet by distance
 * Boosting?
 * 2D grid of facet count numbers for heatmap generation or point-plotting
-* Recordlinkage with ShapeRDD
+* Recordlinkage with ShapeRDD (TODO: add search query as well)
 
 Reference: https://cwiki.apache.org/confluence/display/solr/Spatial+Search
