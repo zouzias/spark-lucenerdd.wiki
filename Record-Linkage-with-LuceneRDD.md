@@ -1,4 +1,4 @@
-Here we give an example of record linkage between two datasets. One dataset is the prefix of country names, whereas the second dataset is all countries. See `approxCountries` and `countries`, respectively below.
+Here is an example of record linkage between two datasets. One dataset is the prefix of country names, whereas the second dataset is all countries. See `approxCountries` and `countries`, respectively below.
 
 ## TL; DR
 
