@@ -13,6 +13,7 @@ Lucene search
 * Cleanup implicits mess using spray-json's approach for Collections.
 
 Spatial
+* DOC: Add documentation for ShapeRDD
 * Add more implicit convertions
 * Bounding box filter
 * Facet by distance
