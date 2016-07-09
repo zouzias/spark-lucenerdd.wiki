@@ -2,7 +2,7 @@ Here is an example of record linkage between two datasets. One dataset is the pr
 
 ## TL; DR
 
-See also [prefix linkage](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/examples/linkagePrefixExample.scala) or [fuzzy linkage](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/examples/linkageFuzzyExample.scala)
+See also [prefix linkage](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/recordLinkage/simpleExamples/linkageFuzzyExample.scala) or [fuzzy linkage](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/recordLinkage/simpleExamples/linkageFuzzyExample.scala)
 
 Examples with "real-world" datasets are available below:
 
