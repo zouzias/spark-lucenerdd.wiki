@@ -13,7 +13,7 @@ Examples with "real-world" datasets are available below:
 
 To run all the above examples, you should provide the spark-csv jars. See `./spark-shell-csv.sh` script
 
-### Example
+### Example usage
 
 We assume that you started `spark-shell` with spark-lucenerdd's assembly JAR loaded. 
 
