@@ -6,10 +6,10 @@ See also [prefix linkage](https://github.com/zouzias/spark-lucenerdd/blob/master
 
 Examples with "real-world" datasets are available below:
 
-* [DBLP vs ACM](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/recordLinkage/runACMBenchmark.scala)
-* [DBLP vs Scholar](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/recordLinkage/runScholarBenchmark.scala)
-* [Amazon vs Google](https://github.com/zouzias/spark-Lucenerdd/blob/master/scripts/recordLinkage/runProductBenchmark.scala)
-* [Abt vs Buy](https://github.com/zouzias/spark-lucenerdd/blob/master/scripts/recordLinkage/runAbtBenchmark.scala)
+* [DBLP vs ACM](https://github.com/zouzias/spark-lucenerdd-examples/blob/master/src/main/scala/org/zouzias/spark/lucenerdd/examples/linkage/LinkageACMvsDBLP.scala)
+* [DBLP vs Scholar](https://github.com/zouzias/spark-lucenerdd-examples/blob/master/src/main/scala/org/zouzias/spark/lucenerdd/examples/linkage/LinkageScholarvsDBLP.scala)
+* [Amazon vs Google](https://github.com/zouzias/spark-lucenerdd-examples/blob/master/src/main/scala/org/zouzias/spark/lucenerdd/examples/linkage/LinkageGooglevsAmazon.scala)
+* [Abt vs Buy](https://github.com/zouzias/spark-lucenerdd-examples/blob/master/src/main/scala/org/zouzias/spark/lucenerdd/examples/linkage/LinkageAbtvsBuy.scala)
 
 To run all the above examples, you should provide the spark-csv jars. See `./spark-shell-csv.sh` script
 
