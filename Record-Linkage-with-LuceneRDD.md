@@ -51,3 +51,13 @@ val linked = luceneRDD.link(approxCountriesRDD, prefixLinker, 10)
 ```
 
 where `linked` has type `RDD[(String, List[SparkScoreDoc])]`
+
+To see the results, 
+
+```
+linked.take(4).foreach(println)
+(gree,List(SparkScoreDoc(1.0,24,0,Text fields:_1:[greece]), SparkScoreDoc(1.0,25,0,Text fields:_1:[greenland])))
+(germa,List(SparkScoreDoc(1.0,21,0,Text fields:_1:[germany])))
+(spa,List(SparkScoreDoc(1.0,22,0,Text fields:_1:[spain])))
+(ita,List(SparkScoreDoc(1.0,44,0,Text fields:_1:[italy])))
+```
