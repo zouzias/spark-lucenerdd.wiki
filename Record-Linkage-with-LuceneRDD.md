@@ -29,7 +29,6 @@ Second, load the list of all country names and instantiate a `LuceneRDD` object,
 
 ```
 import scala.io.Source
-import org.zouzias.spark.lucenerdd.implicits.LuceneRDDImplicits._
  import org.zouzias.spark.lucenerdd.LuceneRDD
 val countries = sc.parallelize(Source.fromFile("src/test/resources/countries.txt").getLines()
       .map(_.toLowerCase()).toSeq)
@@ -48,7 +47,7 @@ Now, to link the two above RDD's do:
 
 
 ```
-val linked = luceneRDD.link(approxCountries, prefixLinker, 10)
+val linked = luceneRDD.link(approxCountriesRDD, prefixLinker, 10)
 ```
 
 where `linked` has type `RDD[(String, List[SparkScoreDoc])]`
