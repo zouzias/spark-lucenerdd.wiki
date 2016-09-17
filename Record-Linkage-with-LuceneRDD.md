@@ -11,7 +11,7 @@ Examples with "real-world" datasets are available below:
 * [Amazon vs Google](https://github.com/zouzias/spark-lucenerdd-examples/blob/master/src/main/scala/org/zouzias/spark/lucenerdd/examples/linkage/LinkageGooglevsAmazon.scala)
 * [Abt vs Buy](https://github.com/zouzias/spark-lucenerdd-examples/blob/master/src/main/scala/org/zouzias/spark/lucenerdd/examples/linkage/LinkageAbtvsBuy.scala)
 
-To run all the above examples, you should provide the spark-csv jars. See `./spark-shell-csv.sh` script
+To run all the above examples, you should provide the spark-csv jars. See the `./spark-shell-csv.sh` script.
 
 ### Example usage
 
