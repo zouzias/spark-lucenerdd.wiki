@@ -5,6 +5,7 @@ Search:
 
 Spatial:
 * [GeoSpark](https://github.com/DataSystemsLab/GeoSpark)
+* [SpatialSpark](https://github.com/syoummer/SpatialSpark)
 
 Entity Linkage:
 * [Duke](https://github.com/larsga/Duke), see also [presentation duke](http://www.slideshare.net/larsga/linking-data-without-common-identifiers)
