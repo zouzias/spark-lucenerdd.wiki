@@ -1,7 +1,7 @@
 Here we collect related projects to spark-lucenerdd:
 
 Search:
-*
+* [Spark Search](http://www.slideshare.net/lucidworks/spark-search-inmemory-distributed-search-with-lucene-spark-and-tachyon-presented-by-taka-shinagawa-sparksearchorg) Lucene Revolution 2015
 
 Spatial:
 * [GeoSpark](https://github.com/DataSystemsLab/GeoSpark)
