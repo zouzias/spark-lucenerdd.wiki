@@ -7,4 +7,4 @@ Spatial:
 * [GeoSpark](https://github.com/DataSystemsLab/GeoSpark)
 
 Entity Linkage:
-* [Duke](https://github.com/larsga/Duke)
+* [Duke](https://github.com/larsga/Duke), see also [presentation duke](http://www.slideshare.net/larsga/linking-data-without-common-identifiers)
