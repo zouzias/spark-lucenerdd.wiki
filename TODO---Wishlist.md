@@ -2,11 +2,7 @@ Here is a list of features that could be implemented.
 
 
 Lucene search
-
-* Store index into disk. Currently only memory.
-* Record linkage: add unit tests with examples from academia.
 * Return count queries?
-* Cleanup implicits mess using spray-json's approach for Collections.
 
 Spatial
 * DOC: Add documentation for ShapeRDD
