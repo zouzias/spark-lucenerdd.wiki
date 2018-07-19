@@ -12,3 +12,4 @@ Spatial:
 Entity Linkage:
 * [Duke](https://github.com/larsga/Duke), see also [presentation duke](http://www.slideshare.net/larsga/linking-data-without-common-identifiers)
 * [Scalable Duplicate Detection Framework utilizing Apache Spark](https://github.com/numbnut/sddf)
+* [Blocking ER](https://sourceforge.net/projects/erframework/files/) interesting keynote talks about blocking strategies for Record Linkage.
