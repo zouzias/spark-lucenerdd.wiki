@@ -1,1 +1,1 @@
-Based on (slide 15):  http://helios.mi.parisdescartes.fr/~themisp/publications/PapadakisPalpanas-TutorialWWW2018.pdf
+The blocked entity linkage is based on(slide 15):  http://helios.mi.parisdescartes.fr/~themisp/publications/PapadakisPalpanas-TutorialWWW2018.pdf
