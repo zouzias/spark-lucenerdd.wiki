@@ -3,6 +3,8 @@ Here is a list of features that could be implemented.
 
 Lucene search
 * Return count queries?
+* Add documentation for linkage with blocking
+* Update README.md with more examples
 
 Spatial
 * DOC: Add documentation for ShapeRDD
